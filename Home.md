@@ -1,4 +1,4 @@
 ## Welcome to Goodreads Clone Full Stack
 
 -[Schema](schema)
-=[State Shape](state-shape) 
+-[State Shape](state-shape) 
