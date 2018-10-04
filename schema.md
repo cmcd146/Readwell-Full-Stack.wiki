@@ -59,6 +59,14 @@
 | `book_id` | integer | not null, foreign key |
 | `bookshelf_id` | integer | not null, foreign key |
 
+`users-bookshelves`
+
+| Column name | datatype | details |
+| ----------- | ----------- | ----------|
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, foreign key |
+| `bookshelf_id` | integer | not null, foreign key |
+
 
 `books-authors`
 
