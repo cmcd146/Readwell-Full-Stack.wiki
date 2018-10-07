@@ -18,21 +18,10 @@
 | ----------- | ----------- | ----------|
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed |
+| `author` | string | not null, indexed |
 | `isbn` | integer | not null, indexed, unique |
 | `genre` | string | indexed |
 | `year` | integer | not null, indexed |
-
-
-`authors`
-
-| Column name | datatype | details |
-| ----------- | ----------- | ----------|
-| `id` | integer | not null, primary key |
-| `fname` | string | indexed |
-| `lname` | string | not null, indexed |
-| `birthdate` | date | |
-| `origin` | string| |
-| `description` | text |  |
 
 `reviews`
 
@@ -66,15 +55,6 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key |
 | `bookshelf_id` | integer | not null, foreign key |
-
-
-`books-authors`
-
-| Column name | datatype | details |
-| ----------- | ----------- | ----------|
-| `id` | integer | not null, primary key |
-| `book_id` | integer | not null, foreign key |
-| `author_id` | integer | not null, foreign key |
 
 `books-users`
 
