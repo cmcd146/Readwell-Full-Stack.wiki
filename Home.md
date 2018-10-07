@@ -6,6 +6,6 @@
 
 -[MVPS](mvps)
 
--[Frontend Routes](frontend-routes)
+-[Frontend Routes and Components](frontend-routes)
 
 -[Backend Routes](backend-routes)
