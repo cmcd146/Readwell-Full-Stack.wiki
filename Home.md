@@ -1,6 +1,6 @@
 ## Welcome to Goodreads Clone Full Stack
 
--[Schema](schema)
+-[Database Schema](schema)
 
 -[State Shape](state-shape) 
 
