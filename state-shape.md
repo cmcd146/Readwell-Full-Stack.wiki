@@ -14,20 +14,12 @@ entities: {
     1: {
       id: 1,
       title: 'book title',
+      author: 'author',
       isbn : 12383942844,
       genre : 'horror',
       authorId: 3,
     }
   },
-  authors: {
-    1: {
-      id: 1,
-      fname: 'john',
-      lname: 'updike',
-      birthdate: 'nov 10, 1933',
-      origin: 'New York City, New York'
-     }
-  }
   reviews: {
     1: {
       id: 1,
@@ -50,18 +42,12 @@ entities: {
       bookshelfId: 2
      }
   }
-  books-authors: {
-    1: {
-      id: 1,
-      bookId: 1,
-      authorId: 2
-     }
-  }
   users-books: {
     1: {
       id: 1,
       bookId: 1,
-      userId: 2
+      userId: 2,
+      readStatus: 'read'
      }
   }
   users-bookshelves: {
