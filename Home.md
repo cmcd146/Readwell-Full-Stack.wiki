@@ -2,7 +2,7 @@
 
 -[Database Schema](schema)
 
--[State Shape](state-shape) 
+-[Sample State](state-shape) 
 
 -[MVPS](mvps)
 
