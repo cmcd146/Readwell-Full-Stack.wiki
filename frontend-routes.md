@@ -19,12 +19,13 @@ The following routes will determine which main components are rendered.
   * `ProfileBookshelfIndex`
     * `ProfileBookshelfIndexItem`
   * `CurrReadComponent`
-* `/book/bookId`
+* `/book/:bookId`
   * `BookComponent`
   * `ReviewIndex`
     * `ReviewIndexItem`
+  * `AddReviewForm`
 * `/book/new`
-  * `NewBookForm`
+  * `AddBookForm`
 * `/bookshelves`
   * `BookshelfIndex`
     * `BookshelfIndexItem`
