@@ -26,11 +26,11 @@
 * `POST /api/bookshelves` - create bookshelf
 
 `bookshelves-users`
-* `POST /api/bookshelves-users` - add user-bookshelf info to joins table to allow user to follow bookshelf
+* `POST /api/bookshelvesUsers` - add user-bookshelf info to joins table to allow user to follow bookshelf
 
 `books-users`
-* `POST /api/books-users` - add user-book info to joins table to allow user to add book and book read status to profile
+* `POST /api/booksUsers` - add user-book info to joins table to allow user to add book and book read status to profile
 
 `books-bookshelves`
-* `POST /api/books-bookshelves` - add books-bookshelf info to joins table to allow user to add books to their bookshelves
+* `POST /api/booksBookshelves` - add books-bookshelf info to joins table to allow user to add books to their bookshelves
 
