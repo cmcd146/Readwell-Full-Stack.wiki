@@ -31,4 +31,6 @@
 `books-users`
 * `POST /api/books-users` - add user-book info to joins table to allow user to add book and book read status to profile
 
+`books-bookshelves`
+* `POST /api/books-bookshelves` - add books-bookshelf info to joins table to allow user to add books to their bookshelves
 
