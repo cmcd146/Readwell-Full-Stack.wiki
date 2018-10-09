@@ -1,6 +1,6 @@
 ## Database Schema
 
-`users`
+### `users`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
@@ -12,7 +12,7 @@
 
 
 
-`books`
+### `books`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
@@ -23,7 +23,7 @@
 | `genre` | string | indexed |
 | `year` | integer | not null, indexed |
 
-`reviews`
+### `reviews`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
@@ -33,14 +33,14 @@
 | `score` | integer | indexed |
 | `book_id` | integer | not null, indexed, foreign key |
 
-`bookshelves`
+### `bookshelves`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
 
-`books-bookshelves`
+### `books-bookshelves`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
@@ -48,7 +48,7 @@
 | `book_id` | integer | not null, foreign key |
 | `bookshelf_id` | integer | not null, foreign key |
 
-`users-bookshelves`
+### `users-bookshelves`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
@@ -56,7 +56,7 @@
 | `user_id` | integer | not null, foreign key |
 | `bookshelf_id` | integer | not null, foreign key |
 
-`books-users`
+### `books-users`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
