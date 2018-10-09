@@ -40,8 +40,9 @@
 | ----------- | ----------- | ----------|
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
+| `creator_id` | integer | not null, indexed, foreign key |
 
-### `books-bookshelves`
+### `shelvings`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
@@ -49,15 +50,7 @@
 | `book_id` | integer | not null, foreign key |
 | `bookshelf_id` | integer | not null, foreign key |
 
-### `users-bookshelves`
-
-| Column name | datatype | details |
-| ----------- | ----------- | ----------|
-| `id` | integer | not null, primary key |
-| `user_id` | integer | not null, foreign key |
-| `bookshelf_id` | integer | not null, foreign key |
-
-### `books-users`
+### `books_users`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
@@ -65,3 +58,13 @@
 | `user_id` | integer | not null, foreign key |
 | `books_id` | integer | not null, foreign key |
 | `read_status` | string | not null, indexed |
+
+## Bonus
+
+### `users_bookshelves`
+
+| Column name | datatype | details |
+| ----------- | ----------- | ----------|
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, foreign key |
+| `bookshelf_id` | integer | not null, foreign key |
