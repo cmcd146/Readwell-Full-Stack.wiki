@@ -1,6 +1,6 @@
 ## Welcome to Goodreads Clone Full Stack
 
-###[Live page]()
+### [Live page]()
 
 * [Database Schema](schema)
 
