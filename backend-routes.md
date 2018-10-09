@@ -32,6 +32,7 @@
 
 `books_users`
 * `POST /api/booksUsers` - add user-book info to joins table to allow user to add book and book read status to profile
+* `PATCH /api/booksUsers/:booksUsersId`- allow user to edit read-status
 * `DELETE /api/booksUsers/:booksUsersId` - remove `books_users` info to allow user to delete book from their profile
 
 `shelvings`
