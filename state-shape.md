@@ -35,7 +35,7 @@ entities: {
       name: 'read',
      }
   }
-  books-bookshelves: {
+  shelvings: {
     1: {
       id: 1,
       bookId: 1,
