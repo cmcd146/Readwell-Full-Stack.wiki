@@ -20,13 +20,14 @@
 
 `reviews`
 * `POST /api/books/:id/reviews` - add review to associated book
-* `PAST /api/books/:id/reviews/:reviewId` - update a review
+* `PATCH /api/books/:id/reviews/:reviewId` - update a review
 * `DELETE /api/books/:id/reviews/:reviewId` - delete review
 
 
 `bookshelves`
 * `GET /api/bookshelves` - returns relevant bookshelf info (depending on whether a user is signed on or not), as well as corresponding joins table information
-* `POST /api/bookshelves` - create bookshelf
+* `POST /api/bookshelves` - create a bookshelf
+* `PATCH /api/bookshelves/:bookshelvesId` - edit a bookshelf
 * `DELETE /api/bookshelves/:bookshelvesId` - remove `bookshelves` info to allow user to delete bookshelf
 
 `books_users`
