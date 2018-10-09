@@ -31,6 +31,7 @@
 | `title` | string | not null, indexed |
 | `body` | text | not null |
 | `score` | integer | indexed |
+| `author_id` | integer | indexed, foreign |
 | `book_id` | integer | not null, indexed, foreign key |
 
 ### `bookshelves`
