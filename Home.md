@@ -1,11 +1,13 @@
 ## Welcome to Goodreads Clone Full Stack
 
--[Database Schema](schema)
+* [Live page]()
 
--[Sample State](state-shape) 
+* [Database Schema](schema)
 
--[MVPS](mvps)
+* [Sample State](state-shape) 
 
--[Frontend Routes and Components](frontend-routes)
+* [MVPS](mvps)
 
--[Backend Routes](backend-routes)
+* [Frontend Routes and Components](frontend-routes)
+
+* [Backend Routes](backend-routes)
