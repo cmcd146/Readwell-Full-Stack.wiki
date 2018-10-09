@@ -26,6 +26,7 @@ entities: {
       title: 'john',
       body: 'What a wonderful book.',
       score: 5,
+      authorId: 1,
       bookId: 2
      }
   }
@@ -33,6 +34,7 @@ entities: {
     1: {
       id: 1,
       name: 'read',
+      creatorId: 2
      }
   }
   shelvings: {
@@ -42,7 +44,7 @@ entities: {
       bookshelfId: 2
      }
   }
-  users-books: {
+  booksUsers: {
     1: {
       id: 1,
       bookId: 1,
@@ -50,7 +52,7 @@ entities: {
       readStatus: 'read'
      }
   }
-  users-bookshelves: {
+  usersBookshelves: {
     1: {
       id: 1,
       bookshelfId: 1,
