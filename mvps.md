@@ -17,12 +17,14 @@ Readwell is a Goodreads clone that allows users to curate and review books and a
 ## 4. Bookshelves (10/13/2018 2 day)
 * Anyone can view bookshelves
 * Logged in users can add books to and create bookshelves
+* Creator can edit or delete bookshelf
 
 ## 5. Reviews (10/16/2018 2 days)
 * Anyone can view reviews
 * Logged in users can post a review of any book
 * The reviews for each book are displayed on that books show page
 * Average review score is displayed
+* Author can edit or delete review
 
 ## 6. Read Status (10/18/2018 1 day)
 * Logged in user can set a read status (read, want to read, currently reading) for a book in their own bookshelf
