@@ -20,17 +20,24 @@
 
 `reviews`
 * `POST /api/books/:id/reviews` - add review to associated book
+* `PAST /api/books/:id/reviews/:reviewId` - update a review
+* `DELETE /api/books/:id/reviews/:reviewId` - delete review
+
 
 `bookshelves`
 * `GET /api/bookshelves` - returns relevant bookshelf info (depending on whether a user is signed on or not), as well as corresponding joins table information
 * `POST /api/bookshelves` - create bookshelf
+* `DELETE /api/bookshelves/:bookshelvesId` - remove `bookshelves` info to allow user to delete bookshelf
 
-`bookshelves-users`
-* `POST /api/bookshelvesUsers` - add user-bookshelf info to joins table to allow user to follow bookshelf
-
-`books-users`
+`books_users`
 * `POST /api/booksUsers` - add user-book info to joins table to allow user to add book and book read status to profile
+* `DELETE /api/booksUsers/:booksUsersId` - remove `books_users` info to allow user to delete book from their profile
 
-`books-bookshelves`
-* `POST /api/booksBookshelves` - add books-bookshelf info to joins table to allow user to add books to their bookshelves
+`shelvings`
+* `POST /api/booksBookshelves` - add `shelvings` info to allow user to add books to their bookshelves
+* `DELETE /api/booksBookshelves/:booksBookshelvesId` - remove `shelvings` info to allow user to remove book from bookshelf
 
+## Bonus
+`users_bookshelves`
+* `POST /api/bookshelvesUsers` - add user-bookshelf info to joins table to allow user to follow bookshelf
+* `DELETE /api/usersBookshelves/:usersBookshelvesId` - remove `users_bookshelves` info to allow user to unfollow bookshelf
