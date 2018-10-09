@@ -11,7 +11,6 @@
 | `session_token` | string | not null, indexed, unique |
 
 
-
 ### `books`
 
 | Column name | datatype | details |
@@ -23,6 +22,7 @@
 | `genre` | string | indexed |
 | `year` | integer | not null, indexed |
 
+
 ### `reviews`
 
 | Column name | datatype | details |
@@ -31,8 +31,11 @@
 | `title` | string | not null, indexed |
 | `body` | text | not null |
 | `score` | integer | indexed |
-| `author_id` | integer | indexed, foreign |
+| `author_id` | integer | indexed, foreign key |
 | `book_id` | integer | not null, indexed, foreign key |
+* `book_id` references `id` in `books` table
+* `author_id` references `id` in `users` table
+
 
 ### `bookshelves`
 
@@ -41,6 +44,8 @@
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
 | `creator_id` | integer | not null, indexed, foreign key |
+* `creator_id` references `id` in `users` table
+
 
 ### `shelvings`
 
@@ -49,6 +54,9 @@
 | `id` | integer | not null, primary key |
 | `book_id` | integer | not null, foreign key |
 | `bookshelf_id` | integer | not null, foreign key |
+* `book_id` references `id` in `books` table
+* `bookshelf_id` references `id` in `bookshelves` table
+
 
 ### `books_users`
 
@@ -56,8 +64,11 @@
 | ----------- | ----------- | ----------|
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key |
-| `books_id` | integer | not null, foreign key |
+| `book_id` | integer | not null, foreign key |
 | `read_status` | string | not null, indexed |
+* `user_id` references `id` in `users` table
+* `book_id` references `id` in `books` table
+
 
 ## Bonus
 
@@ -68,3 +79,5 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key |
 | `bookshelf_id` | integer | not null, foreign key |
+* `user_id` references `id` in `users` table
+* `bookshelf_id` references `id` in `bookshelves` table
